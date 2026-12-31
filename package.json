@@ -8,12 +8,12 @@
 		"generate": "node releaseNoteGenerator.js"
 	},
 	"dependencies": {
-		"axios": "^1.8.4",
+		"axios": "^1.23.0",
 		"dotenv": "^16.4.7",
-		"nodemailer": "^6.10.1",
+		"nodemailer": "^11.4.1",
 		"pdfkit": "^0.13.0"
 	},
 	"engines": {
-		"node": ">=18.0.0"
+		"node": ">=20.0.0"
 	}
 }
