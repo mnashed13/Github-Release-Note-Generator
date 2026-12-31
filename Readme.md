@@ -6,7 +6,7 @@
 
 🚀 Automatically generate beautifully formatted release notes from your GitHub pull requests
 
-[![Node.js Version](https://img.shields.io/badge/node-%3E%3D%2012.0.0-brightgreen.svg)](https://nodejs.org/en/)
+[![Node.js Version](https://img.shields.io/badge/node-%3E%3D%2020.0.0-brightgreen.svg)](https://nodejs.org/en/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 </div>
@@ -27,7 +27,7 @@
 
 ## 📋 Prerequisites
 
-- Node.js (v12 or higher)
+- Node.js (v20 or higher)
 - GitHub Personal Access Token with `repo` scope
 - npm or yarn package manager
 
